@@ -6,6 +6,11 @@
 
 [English](#english) · [Tiếng Việt](#tiếng-việt)
 
+> [!IMPORTANT]
+> **English game only.** Auto Tool supports Clash of Critters on LDPlayer only when the **in-game language is set to English**. Other game languages are not supported. The 11 languages listed below apply to the tool's own interface, not to the game.
+>
+> **Chỉ hỗ trợ game tiếng Anh.** Auto Tool chỉ hỗ trợ Clash of Critters trên LDPlayer khi **ngôn ngữ trong game là tiếng Anh**. Các ngôn ngữ khác của game không được hỗ trợ. 11 ngôn ngữ nêu bên dưới là của giao diện tool, không phải của game.
+
 ## See it in action
 
 | Claim MVP gifts | Auto fishing |
@@ -50,6 +55,7 @@ Recorded on real runs, sped up for viewing. **Fishing:** 10 casts, 10 catches, 0
 
 - 64-bit Windows
 - LDPlayer with Clash of Critters installed
+- **In-game language set to English.** Switch it before you start the tool, whichever language you choose for the tool itself
 
 **One-click setup:** on first launch, press **Configure LDPlayer** and the tool sets the emulator's resolution and ADB for you. No manual LDPlayer settings needed.
 
@@ -124,6 +130,7 @@ Auto Tool only interacts with the game inside LDPlayer. Automated play may be de
 
 - Windows 64-bit
 - LDPlayer đã cài Clash of Critters
+- **Ngôn ngữ trong game là tiếng Anh.** Hãy chuyển game sang tiếng Anh trước khi chạy tool, dù giao diện tool đang dùng ngôn ngữ nào
 
 **Thiết lập một chạm:** lần đầu mở tool, bấm **Configure LDPlayer**, tool tự đặt độ phân giải và bật ADB cho giả lập. Không cần tự chỉnh gì trong LDPlayer.
 
