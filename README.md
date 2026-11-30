@@ -41,6 +41,8 @@ Recorded on real runs, sped up for viewing. **Fishing:** 10 casts, 10 catches, 0
 
 ### What's new
 
+**3.2.3**: Rally scans chat more carefully, closes newly recognized popups, and counts rewards only once. Pause to switch tools; resume the same Rally session during the UTC day, even after End. A new session can also be started manually. Rally logs and daily stats use UTC+0.
+
 **3.3.0**: Activation is simpler. Send the 8-character **Machine ID**, then click **Check again** once your computer is activated. Renewals apply automatically. Keys you already bought work until they expire, and valid ones move to the new system automatically. The tool now needs internet access to check keys.
 
 **3.2.2**: The calculator scans fish records faster and updates remaining gold during the scan. You can view it while auto fishing. Only the latest scan log is saved.
@@ -122,6 +124,8 @@ Auto Tool only interacts with the game inside LDPlayer. Automated play may be de
 - Giao diện 11 ngôn ngữ
 
 ### Có gì mới
+
+**3.2.3**: Rally quét chat chậm hơn để giảm bỏ lỡ, nhận diện thêm màn lạ để đóng và tránh cộng trùng phần thưởng. Tạm dừng để chuyển chức năng; trong cùng ngày UTC có thể tiếp tục phiên cũ kể cả sau khi bấm Kết thúc, hoặc chủ động bắt đầu phiên mới. Log và thống kê theo ngày dùng UTC+0.
 
 **3.3.0**: Kích hoạt dễ hơn. Gửi **Machine ID** gồm 8 ký tự, khi được cấp key thì bấm **Check again** là dùng được. Gia hạn xong, tool tự nhận hạn mới. Key đã mua vẫn dùng được đến hết hạn, key còn hạn tự chuyển sang hệ thống mới. Tool cần Internet để kiểm tra key.
 
