@@ -41,6 +41,8 @@ Recorded on real runs, sped up for viewing. **Fishing:** 10 casts, 10 catches, 0
 
 ### What's new
 
+**3.3.0**: Activation is simpler. Send the 8-character **Machine ID**, then click **Check again** once your computer is activated. Renewals apply automatically. Keys you already bought work until they expire, and valid ones move to the new system automatically. The tool now needs internet access to check keys.
+
 **3.2.2**: The calculator scans fish records faster and updates remaining gold during the scan. You can view it while auto fishing. Only the latest scan log is saved.
 
 **3.2.0**: Fishing adds a **species gold table**. Leave the game on the idle fishing screen or open the fish collection, then press **Scan again** to see each species' weight, current gold, maximum and what is still left. The catch log now records the yellow bonus that slides away, not the silver number beside the fish icon. Rally adds a **Stats** page for one day or every day: joins, entries, cancels, points and cans.
@@ -54,6 +56,7 @@ Recorded on real runs, sped up for viewing. **Fishing:** 10 casts, 10 catches, 0
 ### Requirements
 
 - 64-bit Windows
+- Internet access to activate and check your key
 - LDPlayer with Clash of Critters installed
 - **In-game language set to English.** Switch it before you start the tool, whichever language you choose for the tool itself
 
@@ -69,15 +72,19 @@ Updates are delivered through the app. This repository distributes the installer
 
 ### Activation
 
-On first launch, the **Activation** window shows **two machine lines**. Your key is issued for those lines and works on that computer only.
+On first launch, the **Activation** window shows an 8-character **Machine ID**. Each key covers one computer.
 
-1. Click **Copy code**.
-2. Email the code to either address below, together with the plan you want and your preferred payment method:
+1. Click **Copy ID**.
+2. Email the Machine ID to either address below, together with the plan you want and your preferred payment method:
    - truong.truongbacat@gmail.com
    - trinhtienquang2002@gmail.com
-3. Paste the key you receive into **Key** and click **Continue**.
+3. When the seller confirms that your computer is activated, click **Check again**. If you receive a key such as `COC-XXXX-XXXX-XXXX` instead, paste it into **Key** and click **Continue**.
 
-The tool opens straight away on that computer from then on. Reinstalling Windows or replacing drive `C:` changes the machine code; send the new lines to receive a new key.
+The tool remembers your activation. Renewals apply automatically. Reinstalling Windows or replacing drive `C:` can change the Machine ID; contact the seller to move your key.
+
+- **Offline use:** `COC-…` keys work for up to 24 hours after the last successful check. Older keys that start with `v2.` work offline until they expire, unless the seller has locked them.
+- **Can't connect?** Click **Can't connect? Copy offline code** and send both lines to the seller.
+- **Data sent:** key checks send your Machine ID data, computer name and tool version, plus any key you enter, to the license server. Your IP address may be stored to limit repeated requests. When an older key moves to the new system, the tool also sends that key, the Windows MachineGuid and the drive `C:` serial number for verification. The server does not store that older key or those two values. It stores a hash to prevent the key from being imported again.
 
 ### Pricing
 
@@ -116,6 +123,8 @@ Auto Tool only interacts with the game inside LDPlayer. Automated play may be de
 
 ### Có gì mới
 
+**3.3.0**: Kích hoạt dễ hơn. Gửi **Machine ID** gồm 8 ký tự, khi được cấp key thì bấm **Check again** là dùng được. Gia hạn xong, tool tự nhận hạn mới. Key đã mua vẫn dùng được đến hết hạn, key còn hạn tự chuyển sang hệ thống mới. Tool cần Internet để kiểm tra key.
+
 **3.2.2** giới thiệu **Công cụ tính** với quét danh sách cá nhanh hơn và cập nhật điểm còn lại ngay trong lúc quét. Có thể mở xem khi đang tự câu. Công cụ chỉ giữ log của lần quét gần nhất.
 
 **3.2.0**: Câu cá có **Bảng điểm vàng cá**. Để game ở màn câu đang rảnh hoặc mở sẵn kho cá, rồi bấm **Quét lại** để xem cân nặng, điểm vàng hiện tại, điểm tối đa và phần còn thu được của từng loài. Cột điểm vàng ghi chữ vàng cộng điểm vừa trượt đi, không còn lấy số bạc cạnh icon cá. Rally có mục **Thống kê** theo một ngày hoặc tất cả ngày: số lần xin, vào được, hủy, điểm và lon.
@@ -129,6 +138,7 @@ Auto Tool only interacts with the game inside LDPlayer. Automated play may be de
 ### Yêu cầu
 
 - Windows 64-bit
+- Internet để kích hoạt và kiểm tra key
 - LDPlayer đã cài Clash of Critters
 - **Ngôn ngữ trong game là tiếng Anh.** Hãy chuyển game sang tiếng Anh trước khi chạy tool, dù giao diện tool đang dùng ngôn ngữ nào
 
@@ -144,15 +154,19 @@ Các bản cập nhật được nhận ngay trong ứng dụng. Repo này chỉ
 
 ### Kích hoạt
 
-Lần đầu mở tool, hộp **Activation** hiện **hai dòng mã máy**. Key được cấp theo đúng hai dòng này và chỉ dùng trên máy đó.
+Lần đầu mở tool, hộp **Activation** hiện **Machine ID** gồm 8 ký tự. Mỗi key dùng cho một máy.
 
-1. Bấm **Copy code**.
-2. Gửi mã qua email tới một trong hai địa chỉ dưới đây, kèm gói muốn mua và hình thức thanh toán:
+1. Bấm **Copy ID**.
+2. Gửi Machine ID qua email tới một trong hai địa chỉ dưới đây, kèm gói muốn mua và hình thức thanh toán:
    - truong.truongbacat@gmail.com
    - trinhtienquang2002@gmail.com
-3. Dán key nhận được vào ô **Key** và bấm **Continue**.
+3. Khi người bán báo đã kích hoạt, bấm **Check again**. Nếu nhận được key dạng `COC-XXXX-XXXX-XXXX`, dán key vào ô **Key** rồi bấm **Continue**.
 
-Từ lần sau, tool mở thẳng trên máy đó. Nếu cài lại Windows hoặc thay ổ `C:`, mã máy sẽ đổi; gửi lại hai dòng mới để nhận key mới.
+Tool sẽ nhớ kích hoạt trên máy này. Gia hạn xong, tool tự nhận hạn mới. Cài lại Windows hoặc thay ổ `C:` có thể làm Machine ID thay đổi; hãy liên hệ người bán để chuyển key.
+
+- **Khi mất mạng:** key `COC-…` dùng được tối đa 24 giờ kể từ lần kiểm tra thành công gần nhất. Key cũ bắt đầu bằng `v2.` dùng được đến hết hạn, trừ khi người bán đã khoá key.
+- **Không kết nối được?** Bấm **Can't connect? Copy offline code** rồi gửi cả hai dòng cho người bán.
+- **Dữ liệu gửi đi:** khi kiểm tra key, tool gửi dữ liệu Machine ID, tên máy, phiên bản tool và key bạn nhập (nếu có) đến máy chủ key. Máy chủ có thể lưu địa chỉ IP để giới hạn số lần gửi yêu cầu. Khi chuyển key cũ sang hệ thống mới, tool gửi thêm key cũ, MachineGuid của Windows và serial ổ `C:` để kiểm tra. Máy chủ không lưu key cũ và hai giá trị này, chỉ lưu một mã băm để key không bị chuyển hai lần.
 
 ### Bảng giá
 
