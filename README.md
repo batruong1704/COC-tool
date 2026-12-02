@@ -1,15 +1,15 @@
 # Clash of Critters — Auto Tool
 
-**Let the game play itself.** Auto Tool claims MVP gifts, fishes, joins rallies and runs Artifact Adventure for you on LDPlayer, while your PC stays free for everything else.
+**Let the game play itself.** Auto Tool claims MVP gifts, fishes, joins rallies and runs Artifact Adventure for you on LDPlayer or BlueStacks, while your PC stays free for everything else.
 
-**Để game tự chạy.** Auto Tool tự nhận quà MVP, câu cá, tham gia rally và chơi Artifact Adventure trên LDPlayer, trong khi máy tính của bạn vẫn rảnh tay cho việc khác.
+**Để game tự chạy.** Auto Tool tự nhận quà MVP, câu cá, tham gia rally và chơi Artifact Adventure trên LDPlayer hoặc BlueStacks, trong khi máy tính của bạn vẫn rảnh tay cho việc khác.
 
 [English](#english) · [Tiếng Việt](#tiếng-việt)
 
 > [!IMPORTANT]
-> **English game only.** Auto Tool supports Clash of Critters on LDPlayer only when the **in-game language is set to English**. Other game languages are not supported. The 11 languages listed below apply to the tool's own interface, not to the game.
+> **English game only.** Auto Tool supports Clash of Critters on LDPlayer or BlueStacks when the **in-game language is set to English**. Other game languages are not supported. The 11 languages listed below apply to the tool's own interface, not to the game.
 >
-> **Chỉ hỗ trợ game tiếng Anh.** Auto Tool chỉ hỗ trợ Clash of Critters trên LDPlayer khi **ngôn ngữ trong game là tiếng Anh**. Các ngôn ngữ khác của game không được hỗ trợ. 11 ngôn ngữ nêu bên dưới là của giao diện tool, không phải của game.
+> **Chỉ hỗ trợ game tiếng Anh.** Auto Tool chỉ hỗ trợ Clash of Critters trên LDPlayer hoặc BlueStacks khi **ngôn ngữ trong game là tiếng Anh**. Các ngôn ngữ khác của game không được hỗ trợ. 11 ngôn ngữ nêu bên dưới là của giao diện tool, không phải của game.
 
 ## See it in action
 
@@ -41,6 +41,8 @@ Recorded on real runs, sped up for viewing. **Fishing:** 10 casts, 10 catches, 0
 
 ### What's new
 
+**3.4.0**: Insert a UID next in the gift queue, after the current UID. Gift collection now saves the latest session so you can resume it, and more reliably handles the gift selection step. Added BlueStacks support. Rally now handles unexpected screens and tracks runs more clearly.
+
 **3.3.0**: The tool now shows a notice when a new version is available, without interrupting your run. Activation is simpler. Send the 8-character **Machine ID**, then click **Check again** once your computer is activated. Renewals apply automatically. Keys you already bought work until they expire, and valid ones move to the new system automatically. The tool now needs internet access to check keys. Rally scans chat more carefully, closes more popups and avoids counting the same reward twice. You can pause Rally to switch tools, then resume the same session during the UTC day, even after End, or start a new one. New Rally logs and daily stats use UTC+0. **Note:** Rally stats from 3.2.2 and earlier do not appear in this version. Rally session history, stats and logs older than 30 days are removed automatically, except for data from unfinished sessions. Fishing results are saved after each cast.
 
 **3.2.2**: The calculator scans fish records faster and updates remaining gold during the scan. You can view it while auto fishing. Only the latest scan log is saved.
@@ -57,7 +59,7 @@ Recorded on real runs, sped up for viewing. **Fishing:** 10 casts, 10 catches, 0
 
 - 64-bit Windows
 - Internet access to activate and check your key
-- LDPlayer with Clash of Critters installed
+- LDPlayer or BlueStacks with Clash of Critters installed
 - **In-game language set to English.** Switch it before you start the tool, whichever language you choose for the tool itself
 
 **One-click setup:** on first launch, press **Configure LDPlayer** and the tool sets the emulator's resolution and ADB for you. No manual LDPlayer settings needed.
@@ -102,7 +104,7 @@ Need it on another computer? Each additional computer requires its own key.
 
 ### Fair-use notice
 
-Auto Tool only interacts with the game inside LDPlayer. Automated play may be detected by the game and can lead to account restrictions. We recommend starting on a secondary account with a small UID list.
+Auto Tool only interacts with the game inside the emulator. Automated play may be detected by the game and can lead to account restrictions. We recommend starting on a secondary account with a small UID list.
 
 ---
 
@@ -123,6 +125,8 @@ Auto Tool only interacts with the game inside LDPlayer. Automated play may be de
 
 ### Có gì mới
 
+**3.4.0**: Chèn UID vào lượt kế tiếp sau UID đang xử lý trong hàng chờ nhận quà. Nhận quà lưu phiên gần nhất để tiếp tục và xử lý bước chọn quà ổn định hơn. Bổ sung hỗ trợ BlueStacks. Rally xử lý màn hình bất thường và theo dõi lượt chạy rõ hơn.
+
 **3.3.0**: Tool hiện thông báo khi có phiên bản mới và không làm dừng việc đang chạy. Kích hoạt dễ hơn. Gửi **Machine ID** gồm 8 ký tự, khi được cấp key thì bấm **Check again** là dùng được. Gia hạn xong, tool tự nhận hạn mới. Key đã mua vẫn dùng được đến hết hạn, key còn hạn tự chuyển sang hệ thống mới. Tool cần Internet để kiểm tra key. Rally quét chat kỹ hơn, đóng được thêm nhiều màn lạ và tránh cộng trùng phần thưởng. Bạn có thể tạm dừng Rally để chuyển chức năng rồi tiếp tục phiên cũ trong cùng ngày UTC, kể cả sau khi bấm Kết thúc, hoặc bắt đầu phiên mới. Nhật ký Rally mới và thống kê theo ngày dùng UTC+0. **Lưu ý:** thống kê Rally từ 3.2.2 trở về trước không hiện trong bản này. Lịch sử phiên, thống kê và nhật ký Rally quá 30 ngày được tự động xoá, trừ dữ liệu của phiên chưa kết thúc. Kết quả câu cá được lưu sau mỗi lượt.
 
 **3.2.2** giới thiệu **Công cụ tính** với quét danh sách cá nhanh hơn và cập nhật điểm còn lại ngay trong lúc quét. Có thể mở xem khi đang tự câu. Công cụ chỉ giữ log của lần quét gần nhất.
@@ -139,7 +143,7 @@ Auto Tool only interacts with the game inside LDPlayer. Automated play may be de
 
 - Windows 64-bit
 - Internet để kích hoạt và kiểm tra key
-- LDPlayer đã cài Clash of Critters
+- LDPlayer hoặc BlueStacks đã cài Clash of Critters
 - **Ngôn ngữ trong game là tiếng Anh.** Hãy chuyển game sang tiếng Anh trước khi chạy tool, dù giao diện tool đang dùng ngôn ngữ nào
 
 **Thiết lập một chạm:** lần đầu mở tool, bấm **Configure LDPlayer**, tool tự đặt độ phân giải và bật ADB cho giả lập. Không cần tự chỉnh gì trong LDPlayer.
@@ -184,4 +188,4 @@ Dùng thêm máy khác thì mỗi máy cần một key riêng.
 
 ### Lưu ý khi sử dụng
 
-Auto Tool chỉ thao tác với game bên trong LDPlayer. Game có thể phát hiện thao tác tự động và hạn chế tài khoản. Nên bắt đầu bằng tài khoản phụ với danh sách UID nhỏ.
+Auto Tool chỉ thao tác với game bên trong giả lập. Game có thể phát hiện thao tác tự động và hạn chế tài khoản. Nên bắt đầu bằng tài khoản phụ với danh sách UID nhỏ.
