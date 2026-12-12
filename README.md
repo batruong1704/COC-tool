@@ -41,6 +41,8 @@ Recorded on real runs, sped up for viewing. **Fishing:** 10 casts, 10 catches, 0
 
 ### What's new
 
+**3.6.0**: Long fishing runs no longer stop on their own after an hour or two, and LDPlayer no longer keeps growing its RAM while you fish. Fishing remembers an unfinished session: stop, close the tool or restart the PC, then press Start again to continue up to your number of casts, with results, Gold and time kept (**New session** starts over). With the new **Auto recovery** switches in Settings, shared by Fishing and Rally, the tool reopens the game if it closes or restarts LDPlayer if it freezes, closes the ads and reward screens that follow, and goes back to fishing. Reopening the game now also works on LDPlayer 14.
+
 **3.5.0**: A new interface: features on a left rail, sub-pages as tabs along the top, and a slimmer settings column that leaves more room for the log, also on small screens. The fishing Multiplier gets − / + buttons, and tap calibration now tunes the next fishing run. Rally adds a new **Statistics** page with a points-per-day chart, optional switches to reopen the game if it closes and to restart a frozen LDPlayer, and steadier Join taps. Rally diagnostic images take far less disk space and are kept for 7 days. BlueStacks support and the dark theme were removed; the tool now runs on LDPlayer 9 only.
 
 **3.4.0**: Insert a UID next in the gift queue, after the current UID. Gift collection now saves the latest session so you can resume it, and more reliably handles the gift selection step. Added BlueStacks support. Rally now handles unexpected screens and tracks runs more clearly.
@@ -126,6 +128,8 @@ Auto Tool only interacts with the game inside the emulator. Automated play may b
 - Giao diện 11 ngôn ngữ
 
 ### Có gì mới
+
+**3.6.0**: Câu cá lâu không còn tự dừng sau một, hai giờ, và LDPlayer không còn phình RAM khi câu. Câu cá nhớ phiên đang dở: dừng, tắt tool hay khởi động lại máy rồi bấm chạy lại là câu tiếp cho đủ số lượt, giữ nguyên kết quả, Gold và thời gian (**Phiên mới** để câu lại từ đầu). Với các công tắc **Tự xử lý sự cố** mới trong Cấu hình, dùng chung cho Câu cá và Rally, tool tự mở lại game khi bị đóng hoặc khởi động lại LDPlayer khi bị đơ, đóng quảng cáo và màn quà hiện ra sau đó, rồi câu tiếp. Tự mở lại game nay chạy cả trên LDPlayer 14.
 
 **3.5.0**: Giao diện mới: chức năng ở cột bên trái, các trang con thành tab trên cùng, cột cài đặt gọn hơn để phần log rộng hơn, dùng tốt cả trên màn hình nhỏ. Ô Hệ số câu cá có nút − / +, và kết quả hiệu chuẩn nút bấm được dùng để canh cú bấm cho lần câu sau. Rally có trang **Thống kê** mới với biểu đồ điểm theo ngày, công tắc tự mở lại game khi bị đóng và tự khởi động lại LDPlayer khi bị đơ, và bấm Join chắc tay hơn. Ảnh chẩn đoán Rally tốn ít dung lượng hơn nhiều và chỉ giữ 7 ngày. Bỏ hỗ trợ BlueStacks và giao diện tối; tool chỉ chạy với LDPlayer 9.
 
