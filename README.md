@@ -1,8 +1,8 @@
 # Clash of Critters — Auto Tool
 
-**Let the game play itself.** Auto Tool claims MVP gifts, fishes, joins rallies and runs Artifact Adventure for you on LDPlayer, while your PC stays free for everything else.
+**Let the game play itself.** Auto Tool claims MVP gifts, fishes, joins rallies, runs Artifact Adventure and suggests where to dig in Treasure Hunt for you on LDPlayer, while your PC stays free for everything else.
 
-**Để game tự chạy.** Auto Tool tự nhận quà MVP, câu cá, tham gia rally và chơi Artifact Adventure trên LDPlayer, trong khi máy tính của bạn vẫn rảnh tay cho việc khác.
+**Để game tự chạy.** Auto Tool tự nhận quà MVP, câu cá, tham gia rally, chơi Artifact Adventure và gợi ý ô đào trong Treasure Hunt trên LDPlayer, trong khi máy tính của bạn vẫn rảnh tay cho việc khác.
 
 [English](#english) · [Tiếng Việt](#tiếng-việt)
 
@@ -34,12 +34,15 @@ Recorded on real runs, sped up for viewing. **Fishing:** 10 casts, 10 catches, 0
 | **Auto fishing** | Choose the number of casts and a multiplier | Casts are fished through to the end, golden fish included, with catches and Gold tallied live. |
 | **Join rallies** | Press Start | Open rallies are joined continuously until you stop. Points and cans are totalled per day. |
 | **Artifact Adventure** | Set a Torch budget and your rules | Stages, rewards and Zobo encounters are handled within your limits. |
+| **Treasure Hunt** | Open the dig board and press Start | Each tile shows its treasure chance and ★ marks the best one. Click to dig; the tool can dig the rest once every treasure is found. |
 
 - Runs entirely inside the emulator, so your mouse and keyboard stay free
 - Two windows, two emulators, side by side
 - Interface available in 11 languages
 
 ### What's new
+
+**4.0.0**: New **Treasure Hunt** helper. The tool reads the dig board and the scanner, shows the chance of treasure on every tile and marks the best one to dig. Click a tile to dig it, pick the item when you hit one, and press **Dig the rest** once every treasure is known. If the tool misreads the stage or an item, correct it by hand.
 
 **3.6.1**: Fishing can now claim better fishing rods for you. Turn on the new switch and, whenever the fishing screen says a better rod is ready, the tool collects the Rewards milestones, opens the reward balls and cards, and goes straight back to fishing.
 
@@ -124,12 +127,15 @@ Auto Tool only interacts with the game inside the emulator. Automated play may b
 | **Tự câu cá** | Chọn số lượt và hệ số | Câu trọn từng lượt, kể cả cá vàng, thống kê số cá và Gold theo thời gian thực. |
 | **Tham gia rally** | Bấm Bắt đầu | Liên tục vào các rally đang mở cho đến khi bạn dừng, điểm và lon được cộng theo ngày. |
 | **Artifact Adventure** | Đặt số Torch và luật chơi | Tự qua stage, nhận thưởng và xử lý Zobo trong giới hạn bạn đặt. |
+| **Treasure Hunt** | Mở bàn đào rồi bấm Bắt đầu | Hiện % có kho báu trên từng ô, ★ là ô nên đào. Bấm ô để đào, tool tự đào nốt khi đã biết hết chỗ. |
 
 - Chạy hoàn toàn trong giả lập, chuột và bàn phím vẫn rảnh
 - Hai cửa sổ chạy song song trên hai giả lập
 - Giao diện 11 ngôn ngữ
 
 ### Có gì mới
+
+**4.0.0**: Thêm trợ thủ **Treasure Hunt**. Tool đọc bàn đào và máy quét, hiện % có kho báu trên từng ô và đánh dấu ô nên đào. Bấm ô để đào, chọn item khi trúng, bấm **Tự đào nốt** khi đã biết hết chỗ. Tool đọc sai stage hay item thì sửa tay được.
 
 **3.6.1**: Câu cá có thể tự nhận cần câu tốt hơn. Bật công tắc mới, mỗi khi màn câu báo có cần tốt hơn, tool nhận các mốc Rewards, mở bóng thưởng và thẻ, rồi quay lại câu ngay.
 
