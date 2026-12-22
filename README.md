@@ -35,7 +35,7 @@ Recorded on real runs, sped up for viewing. **Fishing:** 10 casts, 10 catches, 0
 | **Join rallies** | Press Start | Open rallies are joined continuously until you stop. Points and cans are totalled per day. |
 | **Artifact Adventure** | Set a Torch budget and your rules | Stages, rewards and Zobo encounters are handled within your limits. |
 | **Treasure Hunt** | Open the dig board and press Start | Each tile shows its treasure chance and ★ marks the best one. Click to dig or press **Dig suggested tile**; the tool can dig the rest once every treasure is found. |
-| **Tatari teams** | Scan your Tatari, then press **Build team & fight** | A team that has already cleared the stage is rebuilt from your own Tatari and the campaign runs on. After a loss, another proven team is tried. Browse every Tatari at every tier in the **Library**. |
+| **Tatari teams** | Scan your Tatari, then press **Build team & fight** | A team that has already cleared the stage is rebuilt from your own Tatari and the campaign runs on. After a loss, another proven team is tried, starting with teams other tool users have won with. To test your own idea, set up the team in the game and press **Fight with board team**; when it wins, share it from the **Share** tab. Browse every Tatari at every tier in the **Library**. |
 
 - Runs entirely inside the emulator, so your mouse and keyboard stay free
 - Two windows, two emulators, side by side
@@ -70,7 +70,7 @@ The tool remembers your activation. Renewals apply automatically. Reinstalling W
 
 - **Offline use:** `COC-…` keys work for up to 24 hours after the last successful check. Older keys that start with `v2.` work offline until they expire, unless the seller has locked them.
 - **Can't connect?** Click **Can't connect? Copy offline code** and send both lines to the seller.
-- **Data sent:** key checks send your Machine ID data, computer name and tool version, plus any key you enter, to the license server. Your IP address may be stored to limit repeated requests. When an older key moves to the new system, the tool also sends that key, the Windows MachineGuid and the drive `C:` serial number for verification. The server does not store that older key or those two values. It stores a hash to prevent the key from being imported again.
+- **Data sent:** key checks send your Machine ID data, computer name and tool version, plus any key you enter, to the license server. Your IP address may be stored to limit repeated requests. When an older key moves to the new system, the tool also sends that key, the Windows MachineGuid and the drive `C:` serial number for verification. The server does not store that older key or those two values. It stores a hash to prevent the key from being imported again. When you share a Tatari team, the tool sends the team, the stages it cleared and your Tatari level with your Machine ID; other users only see the team, the stages and how many computers won with it. Loading shared teams sends your Machine ID and the chapter.
 
 ### Pricing
 
@@ -103,7 +103,7 @@ Auto Tool only interacts with the game inside the emulator. Automated play may b
 | **Tham gia rally** | Bấm Bắt đầu | Liên tục vào các rally đang mở cho đến khi bạn dừng, điểm và lon được cộng theo ngày. |
 | **Artifact Adventure** | Đặt số Torch và luật chơi | Tự qua stage, nhận thưởng và xử lý Zobo trong giới hạn bạn đặt. |
 | **Treasure Hunt** | Mở bàn đào rồi bấm Bắt đầu | Hiện % có kho báu trên từng ô, ★ là ô nên đào. Bấm ô hoặc nút **Đào ô gợi ý** để đào, tool tự đào nốt khi đã biết hết chỗ. |
-| **Đội hình Tatari** | Quét Tatari của bạn rồi bấm **Xếp đội & đánh** | Dựng lại đội hình đã từng thắng ải đó bằng chính Tatari của bạn và đánh tiếp chiến dịch. Thua thì tự thử đội hình khác. Xem mọi Tatari ở mọi bậc trong **Thư viện**. |
+| **Đội hình Tatari** | Quét Tatari của bạn rồi bấm **Xếp đội & đánh** | Dựng lại đội hình đã từng thắng ải đó bằng chính Tatari của bạn và đánh tiếp chiến dịch. Thua thì tự thử đội hình khác, ưu tiên đội người dùng tool khác đã thắng. Muốn thử đội của mình thì tự xếp trong game rồi bấm **Đánh với đội trên sân**; thắng thì chia sẻ ở tab **Chia sẻ**. Xem mọi Tatari ở mọi bậc trong **Thư viện**. |
 
 - Chạy hoàn toàn trong giả lập, chuột và bàn phím vẫn rảnh
 - Hai cửa sổ chạy song song trên hai giả lập
@@ -138,7 +138,7 @@ Tool sẽ nhớ kích hoạt trên máy này. Gia hạn xong, tool tự nhận h
 
 - **Khi mất mạng:** key `COC-…` dùng được tối đa 24 giờ kể từ lần kiểm tra thành công gần nhất. Key cũ bắt đầu bằng `v2.` dùng được đến hết hạn, trừ khi người bán đã khoá key.
 - **Không kết nối được?** Bấm **Can't connect? Copy offline code** rồi gửi cả hai dòng cho người bán.
-- **Dữ liệu gửi đi:** khi kiểm tra key, tool gửi dữ liệu Machine ID, tên máy, phiên bản tool và key bạn nhập (nếu có) đến máy chủ key. Máy chủ có thể lưu địa chỉ IP để giới hạn số lần gửi yêu cầu. Khi chuyển key cũ sang hệ thống mới, tool gửi thêm key cũ, MachineGuid của Windows và serial ổ `C:` để kiểm tra. Máy chủ không lưu key cũ và hai giá trị này, chỉ lưu một mã băm để key không bị chuyển hai lần.
+- **Dữ liệu gửi đi:** khi kiểm tra key, tool gửi dữ liệu Machine ID, tên máy, phiên bản tool và key bạn nhập (nếu có) đến máy chủ key. Máy chủ có thể lưu địa chỉ IP để giới hạn số lần gửi yêu cầu. Khi chuyển key cũ sang hệ thống mới, tool gửi thêm key cũ, MachineGuid của Windows và serial ổ `C:` để kiểm tra. Máy chủ không lưu key cũ và hai giá trị này, chỉ lưu một mã băm để key không bị chuyển hai lần. Khi bạn chia sẻ đội Tatari, tool gửi đội hình, các ải đã thắng và cấp Tatari kèm Machine ID; người dùng khác chỉ thấy đội hình, các ải và số máy đã thắng với đội đó. Khi tải đội được chia sẻ, tool gửi Machine ID và chương đang chơi.
 
 ### Bảng giá
 
