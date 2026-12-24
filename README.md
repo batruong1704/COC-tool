@@ -1,8 +1,8 @@
 # Clash of Critters — Auto Tool
 
-**Let the game play itself.** Auto Tool claims MVP gifts, fishes, joins rallies, runs Artifact Adventure, suggests where to dig in Treasure Hunt and builds proven Tatari teams to clear campaign stages for you on LDPlayer, while your PC stays free for everything else.
+**Let the game play itself.** Auto Tool claims MVP gifts, fishes, joins rallies, runs Artifact Adventure, suggests where to dig in Treasure Hunt, builds proven Tatari teams to clear campaign and Dojo stages and trades duplicate album cards for you on LDPlayer, while your PC stays free for everything else.
 
-**Để game tự chạy.** Auto Tool tự nhận quà MVP, câu cá, tham gia rally, chơi Artifact Adventure, gợi ý ô đào trong Treasure Hunt và xếp đội Tatari theo đội hình đã thắng để vượt ải trên LDPlayer, trong khi máy tính của bạn vẫn rảnh tay cho việc khác.
+**Để game tự chạy.** Auto Tool tự nhận quà MVP, câu cá, tham gia rally, chơi Artifact Adventure, gợi ý ô đào trong Treasure Hunt, xếp đội Tatari theo đội hình đã thắng để vượt ải chiến dịch và Dojo, và đổi thẻ album trùng trên LDPlayer, trong khi máy tính của bạn vẫn rảnh tay cho việc khác.
 
 [English](#english) · [Tiếng Việt](#tiếng-việt)
 
@@ -35,7 +35,8 @@ Recorded on real runs, sped up for viewing. **Fishing:** 10 casts, 10 catches, 0
 | **Join rallies** | Press Start | Open rallies are joined continuously until you stop. Points and cans are totalled per day. |
 | **Artifact Adventure** | Set a Torch budget and your rules | Stages, rewards and Zobo encounters are handled within your limits. |
 | **Treasure Hunt** | Open the dig board and press Start | Each tile shows its treasure chance and ★ marks the best one. Click to dig or press **Dig suggested tile**; the tool can dig the rest once every treasure is found. |
-| **Tatari teams** | Scan your Tatari, then press **Build team & fight** | A team that has already cleared the stage is rebuilt from your own Tatari and the campaign runs on. After a loss, another proven team is tried, starting with teams other tool users have won with. To test your own idea, set up the team in the game and press **Fight with board team**; when it wins, share it from the **Share** tab. Browse every Tatari at every tier in the **Library**. |
+| **Tatari teams** | Scan your Tatari, then press **Build team & fight** | A team that has already cleared the stage is rebuilt from your own Tatari and the campaign runs on. After a loss, another proven team is tried, starting with teams other tool users have won with. To test your own idea, set up the team in the game and press **Fight with board team**; when it wins, share it from the **Share** tab. In the Dojo, the tool uses Dojo teams for that element and floor, opens the rewards and moves on to the next stage. Browse every Tatari at every tier in the **Library**. |
+| **Card trade** | Press **Scan album**, list your trade chat groups, then press **Find & exchange** | Your duplicate and missing album cards are found, and matching "Card Exchange" offers in those groups are accepted: you only receive cards you are missing and only give duplicates, never a shiny card. **Test run** checks each offer and always taps Cancel. |
 
 - Runs entirely inside the emulator, so your mouse and keyboard stay free
 - Two windows, two emulators, side by side
@@ -103,7 +104,8 @@ Auto Tool only interacts with the game inside the emulator. Automated play may b
 | **Tham gia rally** | Bấm Bắt đầu | Liên tục vào các rally đang mở cho đến khi bạn dừng, điểm và lon được cộng theo ngày. |
 | **Artifact Adventure** | Đặt số Torch và luật chơi | Tự qua stage, nhận thưởng và xử lý Zobo trong giới hạn bạn đặt. |
 | **Treasure Hunt** | Mở bàn đào rồi bấm Bắt đầu | Hiện % có kho báu trên từng ô, ★ là ô nên đào. Bấm ô hoặc nút **Đào ô gợi ý** để đào, tool tự đào nốt khi đã biết hết chỗ. |
-| **Đội hình Tatari** | Quét Tatari của bạn rồi bấm **Xếp đội & đánh** | Dựng lại đội hình đã từng thắng ải đó bằng chính Tatari của bạn và đánh tiếp chiến dịch. Thua thì tự thử đội hình khác, ưu tiên đội người dùng tool khác đã thắng. Muốn thử đội của mình thì tự xếp trong game rồi bấm **Đánh với đội trên sân**; thắng thì chia sẻ ở tab **Chia sẻ**. Xem mọi Tatari ở mọi bậc trong **Thư viện**. |
+| **Đội hình Tatari** | Quét Tatari của bạn rồi bấm **Xếp đội & đánh** | Dựng lại đội hình đã từng thắng ải đó bằng chính Tatari của bạn và đánh tiếp chiến dịch. Thua thì tự thử đội hình khác, ưu tiên đội người dùng tool khác đã thắng. Muốn thử đội của mình thì tự xếp trong game rồi bấm **Đánh với đội trên sân**; thắng thì chia sẻ ở tab **Chia sẻ**. Ở Dojo, tool dùng đội hình Dojo đúng hệ và tầng, mở quà rồi sang màn sau. Xem mọi Tatari ở mọi bậc trong **Thư viện**. |
+| **Đổi thẻ** | Bấm **Quét album**, nhập các nhóm chat đổi thẻ rồi bấm **Tìm & đổi thẻ** | Biết thẻ trùng và thẻ còn thiếu trong album, tự nhận lời các tin "Card Exchange" khớp trong các nhóm đó: chỉ nhận thẻ còn thiếu, chỉ đưa thẻ trùng, không bao giờ đưa thẻ shiny. **Chạy thử** kiểm từng tin rồi luôn bấm Cancel. |
 
 - Chạy hoàn toàn trong giả lập, chuột và bàn phím vẫn rảnh
 - Hai cửa sổ chạy song song trên hai giả lập
