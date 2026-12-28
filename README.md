@@ -17,7 +17,7 @@
 
 | Clear campaign stages · Tự động vượt ải | Trade album cards · Tự động đổi thẻ |
 |:---:|:---:|
-| [<img src="media/guide-tatari.gif" width="420" alt="Guide: clear campaign stages with Tatari teams">](media/guide-tatari.mp4) | [<img src="media/guide-card-trade.gif" width="420" alt="Guide: trade duplicate album cards">](media/guide-card-trade.mp4) |
+| [<img src="media/guide-tatari.gif" width="390" alt="Guide: clear campaign stages with Tatari teams">](media/guide-tatari.mp4) | [<img src="media/guide-card-trade.gif" width="390" alt="Guide: trade duplicate album cards">](media/guide-card-trade.mp4) |
 | [Watch the full guide (60 s)](media/guide-tatari.mp4) | [Watch the full guide (51 s)](media/guide-card-trade.mp4) |
 
 ### More demos · Demo khác
