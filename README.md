@@ -13,21 +13,12 @@
 
 ## See it in action
 
-### Video guides · Video hướng dẫn
+| Clear stages<br>Vượt ải | Trade cards<br>Đổi thẻ | Claim gifts<br>Nhận quà | Auto fishing<br>Câu cá |
+|:---:|:---:|:---:|:---:|
+| [<img src="media/guide-tatari.gif" width="180" alt="Guide: clear campaign stages with Tatari teams">](media/guide-tatari.mp4) | [<img src="media/guide-card-trade.gif" width="180" alt="Guide: trade duplicate album cards">](media/guide-card-trade.mp4) | [<img src="media/demo-mvp-gifts.gif" width="180" alt="Claim MVP gifts demo">](media/demo-mvp-gifts.mp4) | [<img src="media/demo-fishing.gif" width="180" alt="Auto fishing demo">](media/demo-fishing.mp4) |
+| [Full video (55 s)](media/guide-tatari.mp4) | [Full video (43 s)](media/guide-card-trade.mp4) | [Full video (45 s)](media/demo-mvp-gifts.mp4) | [Full video (52 s)](media/demo-fishing.mp4) |
 
-| Clear campaign stages · Tự động vượt ải | Trade album cards · Tự động đổi thẻ |
-|:---:|:---:|
-| [<img src="media/guide-tatari.gif" width="390" alt="Guide: clear campaign stages with Tatari teams">](media/guide-tatari.mp4) | [<img src="media/guide-card-trade.gif" width="390" alt="Guide: trade duplicate album cards">](media/guide-card-trade.mp4) |
-| [Watch the full guide (60 s)](media/guide-tatari.mp4) | [Watch the full guide (51 s)](media/guide-card-trade.mp4) |
-
-### More demos · Demo khác
-
-| Claim MVP gifts · Nhận quà MVP | Auto fishing · Tự câu cá |
-|:---:|:---:|
-| [<img src="media/demo-mvp-gifts.gif" width="260" alt="Claim MVP gifts demo">](media/demo-mvp-gifts.mp4) | [<img src="media/demo-fishing.gif" width="260" alt="Auto fishing demo">](media/demo-fishing.mp4) |
-| [Watch the full video (45 s)](media/demo-mvp-gifts.mp4) | [Watch the full video (52 s)](media/demo-fishing.mp4) |
-
-Recorded on real runs, sped up for viewing. Player names in chat are blurred. · Quay từ lần chạy thật, có tua nhanh, đã che tên người chơi trong chat.
+Recorded on real runs, sped up for viewing. · Quay từ lần chạy thật, có tua nhanh.
 
 ---
 
