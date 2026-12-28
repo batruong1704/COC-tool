@@ -7,9 +7,9 @@
 [English](#english) · [Tiếng Việt](#tiếng-việt)
 
 > [!IMPORTANT]
-> **English game only.** Auto Tool supports Clash of Critters on LDPlayer when the **in-game language is set to English**. Other game languages are not supported. The 11 languages listed below apply to the tool's own interface, not to the game.
+> **English game only.** Auto Tool supports Clash of Critters on LDPlayer when the **in-game language is set to English**. Other game languages are not supported. The tool's own interface is available in English and Vietnamese.
 >
-> **Chỉ hỗ trợ game tiếng Anh.** Auto Tool chỉ hỗ trợ Clash of Critters trên LDPlayer khi **ngôn ngữ trong game là tiếng Anh**. Các ngôn ngữ khác của game không được hỗ trợ. 11 ngôn ngữ nêu bên dưới là của giao diện tool, không phải của game.
+> **Chỉ hỗ trợ game tiếng Anh.** Auto Tool chỉ hỗ trợ Clash of Critters trên LDPlayer khi **ngôn ngữ trong game là tiếng Anh**. Các ngôn ngữ khác của game không được hỗ trợ. Giao diện của tool có tiếng Việt và tiếng Anh.
 
 ## See it in action
 
@@ -33,8 +33,8 @@ Recorded on real runs, sped up for viewing. · Quay từ lần chạy thật, c�
 | **Join rallies** | Press Start | Open rallies are joined continuously until you stop. Points and cans are totalled per day. |
 | **Artifact Adventure** | Set a Torch budget and your rules | Stages, rewards and Zobo encounters are handled within your limits. |
 | **Treasure Hunt** | Open the dig board and press Start | Each tile shows its treasure chance and ★ marks the best one. Click to dig or press **Dig suggested tile**; the tool can dig the rest once every treasure is found. |
-| **Tatari teams** | Scan your Tatari, then press **Build team & fight** | A team that has already cleared the stage is rebuilt from your own Tatari and the campaign runs on. After a loss, another proven team is tried, starting with teams other tool users have won with. To test your own idea, set up the team in the game and press **Fight with board team**; when it wins, share it from the **Share** tab. In the Dojo, the tool uses Dojo teams for that element and floor, opens the rewards and moves on to the next stage. Browse every Tatari at every tier in the **Library**. |
-| **Card trade** | Press **Scan album**, open a trade chat group in the game, scroll up to the oldest post you want, then press **Start scanning** | Your duplicate and missing album cards are found, and matching "Card Exchange" offers are accepted. Only duplicates are sent, never your last copy and never one of your **Cards never sent**. Shiny cards are not told apart from normal ones, so lock the shiny duplicates you want to keep. Set the **Max star difference** and the **Chat scroll speed**. With **Ask me first**, the tool shows a dialog and a Windows notification and waits for you; with **Trade automatically** it taps Exchange itself. After each trade it presses Claim Now and updates the album. Every offer appears in a result table. |
+| **Auto Map** (Tatari teams) | Create a profile and scan your Tatari in the **Library**, then press **Start Auto Map** | A team that has already cleared the stage is rebuilt from your own Tatari and the campaign runs on. After a loss, another proven team is tried, starting with teams other tool users have won with. To use one specific team, choose **Custom** and pick it. In the Dojo, the tool uses Dojo teams for that element and floor, opens the rewards and moves on to the next stage. Browse every Tatari at every tier in the **Library**. |
+| **Card trade** | Press **Scan album**, open a trade chat group in the game, scroll up to the oldest post you want, then press **Start scanning** | Your duplicate and missing album cards are found, and matching "Card Exchange" offers are accepted once you confirm. Only duplicates are sent, never your last copy and never one of your **Cards never sent**. Shiny cards are not told apart from normal ones, so lock the shiny duplicates you want to keep. Set **Fewer stars allowed**, whether to get **Only missing** cards or **Owned too**, and the **Chat scroll speed**. Before every trade the tool shows a dialog and a Windows notification and waits for you. After each trade it presses Claim Now and updates the album. Every offer appears in a result table. |
 
 ### A look at the app
 
@@ -42,13 +42,13 @@ Recorded on real runs, sped up for viewing. · Quay từ lần chạy thật, c�
 |:---:|:---:|
 | <img src="media/en-rally.png" width="420" alt="Join rallies"><br>**Join rallies**<br>135 rallies joined, 9,109 points and 600 cans over 10 days | <img src="media/en-treasure.png" width="420" alt="Treasure Hunt"><br>**Treasure Hunt**<br>Every tile shows its treasure chance, ★ is the one to dig |
 | <img src="media/en-adventure.png" width="420" alt="Artifact Adventure"><br>**Artifact Adventure**<br>Grade and value of all 20 artifacts, and what is still to earn | <img src="media/en-gifts.png" width="420" alt="Claim gifts"><br>**Claim gifts**<br>230 UIDs worked through in one list, 6 gifts claimed |
-| <img src="media/en-tatari.png" width="420" alt="Tatari teams"><br>**Tatari teams**<br>A proven team rebuilt from the Tatari you own | <img src="media/en-trade.png" width="420" alt="Card trade"><br>**Card trade**<br>Duplicates and missing cards at a glance |
+| <img src="media/en-tatari.png" width="420" alt="Tatari teams"><br>**Auto Map**<br>A proven team rebuilt from the Tatari you own | <img src="media/en-trade.png" width="420" alt="Card trade"><br>**Card trade**<br>Duplicates and missing cards at a glance |
 
 ### Also included
 
 - Runs entirely inside the emulator, so your mouse and keyboard stay free
 - Two windows, two emulators, side by side
-- Interface available in 11 languages
+- Interface in English and Vietnamese
 
 ### Requirements
 
@@ -112,8 +112,8 @@ Auto Tool only interacts with the game inside the emulator. Automated play may b
 | **Tham gia rally** | Bấm Bắt đầu | Liên tục vào các rally đang mở cho đến khi bạn dừng, điểm và lon được cộng theo ngày. |
 | **Artifact Adventure** | Đặt số Torch và luật chơi | Tự qua stage, nhận thưởng và xử lý Zobo trong giới hạn bạn đặt. |
 | **Treasure Hunt** | Mở bàn đào rồi bấm Bắt đầu | Hiện % có kho báu trên từng ô, ★ là ô nên đào. Bấm ô hoặc nút **Đào ô gợi ý** để đào, tool tự đào nốt khi đã biết hết chỗ. |
-| **Đội hình Tatari** | Quét Tatari của bạn rồi bấm **Xếp đội & đánh** | Dựng lại đội hình đã từng thắng ải đó bằng chính Tatari của bạn và đánh tiếp chiến dịch. Thua thì tự thử đội hình khác, ưu tiên đội người dùng tool khác đã thắng. Muốn thử đội của mình thì tự xếp trong game rồi bấm **Đánh với đội trên sân**; thắng thì chia sẻ ở tab **Chia sẻ**. Ở Dojo, tool dùng đội hình Dojo đúng hệ và tầng, mở quà rồi sang màn sau. Xem mọi Tatari ở mọi bậc trong **Thư viện**. |
-| **Đổi thẻ** | Bấm **Quét album**, mở nhóm chat đổi thẻ trong game, kéo lên tới tin cũ nhất muốn quét rồi bấm **Bắt đầu quét** | Biết thẻ trùng và thẻ còn thiếu trong album, tự nhận lời các tin "Card Exchange" khớp. Chỉ đưa thẻ trùng, không bao giờ đưa bản cuối cùng hay thẻ trong **Thẻ không được đổi**. Tool không phân biệt thẻ shiny với thẻ thường, nên hãy khóa thẻ shiny trùng mà bạn muốn giữ. Chỉnh **Chênh lệch sao tối đa** và **Tốc độ lướt chat**. Chọn **Hỏi tôi trước** thì tool hiện hộp hỏi kèm thông báo Windows rồi chờ bạn; chọn **Tự đổi luôn** thì tool tự bấm Exchange. Đổi xong tool bấm Claim Now và cập nhật album. Mọi tin đều hiện trong bảng kết quả. |
+| **Auto Map** (đội hình Tatari) | Tạo hồ sơ và quét Tatari trong **Thư viện**, rồi bấm **Bắt đầu Auto Map** | Dựng lại đội hình đã từng thắng ải đó bằng chính Tatari của bạn và đánh tiếp chiến dịch. Thua thì tự thử đội hình khác, ưu tiên đội người dùng tool khác đã thắng. Muốn chỉ dùng một đội thì chọn **Tự cấu hình** rồi chọn đội đó. Ở Dojo, tool dùng đội hình Dojo đúng hệ và tầng, mở quà rồi sang màn sau. Xem mọi Tatari ở mọi bậc trong **Thư viện**. |
+| **Đổi thẻ** | Bấm **Quét album**, mở nhóm chat đổi thẻ trong game, kéo lên tới tin cũ nhất muốn quét rồi bấm **Bắt đầu quét** | Biết thẻ trùng và thẻ còn thiếu trong album, nhận lời các tin "Card Exchange" khớp sau khi bạn đồng ý. Chỉ đưa thẻ trùng, không bao giờ đưa bản cuối cùng hay thẻ trong **Thẻ không được đổi**. Tool không phân biệt thẻ shiny với thẻ thường, nên hãy khóa thẻ shiny trùng mà bạn muốn giữ. Chỉnh **Số sao được kém**, chọn nhận **Chỉ thẻ chưa có** hoặc **Cả thẻ đã có**, và **Tốc độ lướt chat**. Trước mỗi lần đổi, tool hiện hộp hỏi kèm thông báo Windows rồi chờ bạn. Đổi xong tool bấm Claim Now và cập nhật album. Mọi tin đều hiện trong bảng kết quả. |
 
 ### Giao diện
 
@@ -121,13 +121,13 @@ Auto Tool only interacts with the game inside the emulator. Automated play may b
 |:---:|:---:|
 | <img src="media/vi-rally.png" width="420" alt="Tham gia rally"><br>**Tham gia rally**<br>Vào 135 rally, được 9.109 điểm và 600 lon trong 10 ngày | <img src="media/vi-treasure.png" width="420" alt="Treasure Hunt"><br>**Treasure Hunt**<br>Mỗi ô hiện % có kho báu, ★ là ô nên đào |
 | <img src="media/vi-adventure.png" width="420" alt="Truy lùng cổ vật"><br>**Truy lùng cổ vật**<br>Hạng và giá trị của 20 cổ vật, còn kiếm thêm được bao nhiêu | <img src="media/vi-gifts.png" width="420" alt="Nhận quà"><br>**Nhận quà**<br>Chạy hết danh sách 230 UID, nhận 6 hộp quà |
-| <img src="media/vi-tatari.png" width="420" alt="Đội hình Tatari"><br>**Đội hình Tatari**<br>Đội đã từng thắng, dựng lại bằng Tatari bạn đang có | <img src="media/vi-trade.png" width="420" alt="Đổi thẻ"><br>**Đổi thẻ**<br>Thẻ trùng và thẻ còn thiếu, nhìn là biết |
+| <img src="media/vi-tatari.png" width="420" alt="Đội hình Tatari"><br>**Auto Map**<br>Đội đã từng thắng, dựng lại bằng Tatari bạn đang có | <img src="media/vi-trade.png" width="420" alt="Đổi thẻ"><br>**Đổi thẻ**<br>Thẻ trùng và thẻ còn thiếu, nhìn là biết |
 
 ### Ngoài ra
 
 - Chạy hoàn toàn trong giả lập, chuột và bàn phím vẫn rảnh
 - Hai cửa sổ chạy song song trên hai giả lập
-- Giao diện 11 ngôn ngữ
+- Giao diện tiếng Việt và tiếng Anh
 
 ### Yêu cầu
 
