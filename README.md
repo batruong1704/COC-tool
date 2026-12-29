@@ -63,7 +63,7 @@ Recorded on real runs, sped up for viewing. · Quay từ lần chạy thật, c�
 
 1. Go to the **Releases** page of this repository.
 2. Download `ClashOfCritters-Du-Setup.exe` from the latest release.
-3. Run the installer. No administrator rights are required. Launch **Clash of Critters** from your desktop when it finishes.
+3. Run the installer. No administrator rights are required. Launch **COC-tool** from your desktop when it finishes.
 
 Updates are delivered through the app. It connects to GitHub shortly after startup and every 6 hours to check for a new version. Nothing is installed until you click **Update**. This repository distributes the installer only; source code is not included.
 
@@ -142,7 +142,7 @@ Auto Tool only interacts with the game inside the emulator. Automated play may b
 
 1. Vào mục **Releases** của repo này.
 2. Tải `ClashOfCritters-Du-Setup.exe` ở bản mới nhất.
-3. Chạy bộ cài, không cần quyền quản trị. Cài xong, mở **Clash of Critters** từ màn hình Desktop.
+3. Chạy bộ cài, không cần quyền quản trị. Cài xong, mở **COC-tool** từ màn hình Desktop.
 
 Các bản cập nhật được nhận ngay trong ứng dụng. Tool kết nối GitHub để kiểm tra bản mới sau khi mở và mỗi 6 giờ. Tool chỉ cài khi bạn bấm **Cập nhật**. Repo này chỉ phát hành bộ cài, không chứa mã nguồn.
 
